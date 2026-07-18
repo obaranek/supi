@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.4.2](https://github.com/mrclrchtr/supi/compare/v2.4.1...v2.4.2) (2026-07-18)
+
+
+### Bug Fixes
+
+* **ci:** adapt to biome 2.5.4 ([2b763a2](https://github.com/mrclrchtr/supi/commit/2b763a294189f40fb3c8c547f5cb4bb65ffbf9fc))
+* **deps:** update dependency @biomejs/biome to v2.5.4 ([0b3406b](https://github.com/mrclrchtr/supi/commit/0b3406bac70e6d4d76aa86e913caed50e0c30826))
+
 ## [2.4.1](https://github.com/mrclrchtr/supi/compare/v2.4.0...v2.4.1) (2026-07-15)
 
 
